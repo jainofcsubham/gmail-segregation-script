@@ -1,0 +1,20 @@
+{
+  "name": "gmail-segregation-script",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:old-emails": "node index.js -o",
+    "start:new-emails": "node index.js -n"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "@langchain/community": "^0.3.57",
+    "@langchain/core": "^0.3.78",
+    "@langchain/ollama": "^0.2.4",
+    "googleapis": "^161.0.0"
+  }
+}
